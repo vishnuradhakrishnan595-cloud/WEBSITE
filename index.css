@@ -1,0 +1,248 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #000000;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    height: 70px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #000000;
+}
+
+.brand {
+    color: #22c55e;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #22c55e;
+}
+
+.nav-btn {
+    background: #22c55e;
+    color: #000000 !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.nav-btn:hover {
+    background: #ffffff;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: #000000;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #22c55e;
+}
+
+.hero-content p {
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.primary {
+    background: #22c55e;
+    color: #000000;
+}
+
+.primary:hover {
+    background: #ffffff;
+}
+
+.secondary {
+    border: 2px solid #22c55e;
+    color: #22c55e;
+}
+
+.secondary:hover {
+    background: #22c55e;
+    color: #000000;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+    padding: 80px 8%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.features h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.features > p {
+    color: #333333;
+    margin-bottom: 45px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.feature {
+    width: 30%;
+    padding: 35px 25px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.feature:hover {
+    border-color: #22c55e;
+}
+
+.feature-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.feature h3 {
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature {
+        width: 90%;
+    }
+}
